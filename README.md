@@ -59,3 +59,15 @@ For post author fields, use `.populate("author", "name email avatar")`.
 ```bash
 npm test
 ```
+
+## Automated updates and releases
+
+Renovate checks backend dependencies weekly and can also be run manually from
+the Actions tab. Updates are opened as pull requests against `03-restAPI`.
+
+The Release workflow creates GitHub releases and version tags for
+`03-restAPI` when conventional commits indicate a release:
+
+- `fix: ...` creates a patch release.
+- `feat: ...` creates a minor release.
+- `feat!: ...` or a `BREAKING CHANGE:` footer creates a major release.
